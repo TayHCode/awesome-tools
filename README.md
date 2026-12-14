@@ -812,6 +812,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [Vitest](https://vitest.dev) — Fast Vite-powered unit testing framework with Jest-compatible API, snapshots, coverage and workspaces. **Free · Open source · Local/offline · Complements Jest (already listed).**
 - [Cloudbrowser](https://cloudbrowser.tv/) — Persistent cloud Chrome desktops for browser automation and manual inspection, with CDP access and a permission-controlled live view. **Free tier · 1 browser-hour per UTC month with one running browser and a verified email.**
+- [ColdData API Cost Calculators](https://data.coldstack.dev/compare/email-apis) — Interactive developer API pricing calculators comparing verified published tiers across 11 email APIs, 9 frontier LLM providers, and 7 web scraping/search APIs, plus a no-login read-only MCP endpoint. **Free tier · interactive calculators, 3-row previews, and MCP queries are permanently free; optional full CSV downloads are paid.**
 
 ### CI/CD and build automation
 <!-- verified: 2026-10-16 -->
